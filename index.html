@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FastBite</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+  }
+
+  /* HEADER */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #111;
+    position: sticky;
+    top: 0;
+  }
+
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff3c3c;
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    opacity: 0.8;
+  }
+
+  nav a:hover {
+    opacity: 1;
+  }
+
+  /* HERO */
+  .hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 60px;
+    margin: 0;
+    color: #ff3c3c;
+  }
+
+  .hero p {
+    font-size: 20px;
+    margin-top: 10px;
+    opacity: 0.9;
+  }
+
+  .btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #ff3c3c;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  /* MENU */
+  .menu {
+    padding: 60px;
+    text-align: center;
+  }
+
+  .menu h2 {
+    color: #ff3c3c;
+    margin-bottom: 40px;
+  }
+
+  .items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    background: #1a1a1a;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    background: #222;
+  }
+
+  .price {
+    color: #ff3c3c;
+    font-weight: bold;
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    opacity: 0.7;
+  }
+</style>
+
+</head>
+<body>
+
+<header>
+  <div class="logo">FastBite</div>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#menu">Menu</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Fraîche. Rapide. Délicieux.</h1>
+  <p>Le meilleur fast-food près de chez vous</p>
+  <button class="btn">Commander</button>
+</section>
+
+<section class="menu" id="menu">
+  <h2>Notre Menu</h2>
+
+  <div class="items">
+
+    <div class="card">
+      <h3>Burger Classique</h3>
+      <p>Bœuf juteux, salade fraîche, fromage</p>
+      <p class="price">5,99 €</p>
+    </div>
+
+    <div class="card">
+      <h3>Frites Poulet</h3>
+      <p>Filets de poulet croustillants avec sauce</p>
+      <p class="price">4,99 €</p>
+    </div>
+
+    <div class="card">
+      <h3>Pizza Fromage</h3>
+      <p>Garnie de mozzarella et sauce tomate</p>
+      <p class="price">7,99 €</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 FastBite • Tous droits réservés
+</footer>
+
+</body>
+</html>
